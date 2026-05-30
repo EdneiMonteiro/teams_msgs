@@ -1,5 +1,10 @@
 # 📨 Teams Proactive Messaging
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Azure](https://img.shields.io/badge/Cloud-Azure-0078D4?logo=microsoftazure&logoColor=white)](#)
+[![Last commit](https://img.shields.io/github/last-commit/EdneiMonteiro/teams_msgs)](https://github.com/EdneiMonteiro/teams_msgs/commits)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0765--4201-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0765-4201)
+
 Demo de referência para **envio de mensagens proativas 1:1 em massa via Microsoft Teams** — validada com carga de até **50.000 mensagens** e desenhada para respeitar rate limits do Power Platform, Graph API e Bot Framework.
 
 > ⚠️ Este repositório é uma **demo / prova de conceito**. Antes de usar em produção, revise: segurança, escalabilidade, observabilidade, custos e conformidade. Veja [DISCLAIMER.md](./DISCLAIMER.md) e [SUPPORT.md](./SUPPORT.md).
